@@ -1,0 +1,46 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name">The Workout Planner</string>
+
+    <!-- Login & Register -->
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="security_question">What is your pet\'s name?</string>
+    <string name="security_answer_hint">Security answer</string>
+    <string name="login_button">Login</string>
+    <string name="register_button">Register</string>
+    <string name="no_account_prompt">Don\'t have an account? Register</string>
+    <string name="have_account_prompt">Already have an account? Login</string>
+    <string name="login_title">Welcome Back</string>
+    <string name="register_title">Create Account</string>
+    <string name="login_subtitle">Sign in to keep crushing your workouts</string>
+    <string name="register_subtitle">Set up your account to start planning</string>
+    <string name="invalid_credentials">Invalid credentials. Try again.</string>
+    <string name="register_success">Account created. Please log in.</string>
+    <string name="username_taken">Username already taken.</string>
+    <string name="please_fill_all_fields">Please fill in all fields.</string>
+
+    <!-- Main / list screen -->
+    <string name="my_workouts">My Workouts</string>
+    <string name="empty_workouts">No workouts yet. Tap + to add one.</string>
+    <string name="logout">Logout</string>
+    <string name="add_workout">Add workout</string>
+    <string name="logged_in_as_template">Logged in as %1$s</string>
+
+    <!-- Add / Edit -->
+    <string name="add_workout_title">Add Workout</string>
+    <string name="edit_workout_title">Edit Workout</string>
+    <string name="workout_name">Workout name</string>
+    <string name="muscle_group">Muscle group (e.g. Chest)</string>
+    <string name="sets">Sets</string>
+    <string name="reps">Reps</string>
+    <string name="duration_minutes">Duration (minutes)</string>
+    <string name="day_of_week">Day of week (e.g. Monday)</string>
+    <string name="notes">Notes</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="confirm_delete_title">Delete workout?</string>
+    <string name="confirm_delete_message">This action cannot be undone.</string>
+    <string name="cancel">Cancel</string>
+    <string name="workout_saved">Workout saved.</string>
+    <string name="workout_deleted">Workout deleted.</string>
+</resources>
